@@ -1,0 +1,3 @@
+PASS: Chromium rendered actual HTML/CSS/JS assets with captured local analysis results via Playwright set_content/add_script_tag.
+Verified region selection, KPI changes, approval/rejection states, export button gating, responsive mobile width, and no JavaScript exceptions.
+Direct browser navigation (including localhost and file URLs) was blocked by the test environment's browser policy. Full browser-to-backend navigation and actual download were not tested. Python HTTP integration tests independently exercised live endpoints.

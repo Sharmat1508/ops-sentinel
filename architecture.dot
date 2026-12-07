@@ -1,0 +1,17 @@
+digraph Sentinel {
+ graph [rankdir=LR,bgcolor="#f3f7fa",pad="0.35",nodesep="0.32",ranksep="0.64",fontname="Helvetica",label="OpsSentinel  |  Governed service-reliability intelligence\nLocal implementation and optional model adapters",labelloc=t,fontsize=23,fontcolor="#10283f"];
+ node [shape=box,style="rounded,filled",fillcolor="white",color="#a5b6c7",fontname="Helvetica",fontcolor="#10283f",fontsize=12,margin="0.19,0.14"];
+ edge [color="#398b87",fontname="Helvetica",fontsize=10,fontcolor="#526a7b",arrowsize=.75];
+ ui [label="Operations dashboard\nKPIs · charts · review",fillcolor="#e0f5f0"];
+ host [label="Python HTTP host\nScoped investigation\nEvidence + audit trace",fillcolor="#e0f5f0"];
+ client [label="MCP client\nJSON-RPC over stdio"];
+ server [label="MCP server\n3 allowlisted read-only tools",fillcolor="#e0f5f0"];
+ sql [label="SQLite analytics\nSynthetic CSVs"];
+ rag [label="BM25 retrieval\nSynthetic policy documents"];
+ review [label="Human approval gate\nLocal status + JSON export",fillcolor="#e0f5f0"];
+ claude [label="Claude Messages API\nOptional tool-use loop\nMock-tested only",style="rounded,dashed,filled",color="#a48bcd",fillcolor="#f4edff"];
+ aws [label="Amazon Bedrock Converse\nOptional synthesis adapter\nNot live-tested",style="rounded,dashed,filled",color="#a48bcd",fillcolor="#f4edff"];
+ lake [label="Databricks SQL / Unity Catalog\nProposed migration only",style="rounded,dashed,filled",color="#a48bcd",fillcolor="#f4edff"];
+ ui -> host [label="region + mode"]; host -> client; client -> server [dir=both,label="initialize / list / call"]; server -> sql; server -> rag; host -> review [label="draft only"]; host -> claude [dir=both,style=dashed,color="#9778c2"]; host -> aws [dir=both,style=dashed,color="#9778c2"]; sql -> lake [style=dashed,label="future",color="#9778c2"];
+ {rank=same;claude;aws;client;review} {rank=same;sql;rag}
+}

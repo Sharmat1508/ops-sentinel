@@ -1,0 +1,32 @@
+test_empty_retrieval (test_sentinel.DataTests.test_empty_retrieval) ... ok
+test_incident_rank (test_sentinel.DataTests.test_incident_rank) ... ok
+test_invalid_region (test_sentinel.DataTests.test_invalid_region) ... ok
+test_invalid_search (test_sentinel.DataTests.test_invalid_search) ... ok
+test_read_only (test_sentinel.DataTests.test_read_only) ... ok
+test_region (test_sentinel.DataTests.test_region) ... ok
+test_retrieval (test_sentinel.DataTests.test_retrieval) ... ok
+test_weighted_kpi (test_sentinel.DataTests.test_weighted_kpi) ... ok
+test_approval (test_sentinel.HTTPTests.test_approval) ... 127.0.0.1 - - [07/Dec/2026 15:43:23] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 15:43:23] "POST /api/review HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 15:43:23] "POST /api/review HTTP/1.1" 409 -
+ok
+test_cloud_consent (test_sentinel.HTTPTests.test_cloud_consent) ... 127.0.0.1 - - [07/Dec/2026 15:43:23] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_home (test_sentinel.HTTPTests.test_home) ... 127.0.0.1 - - [07/Dec/2026 15:43:23] "GET / HTTP/1.1" 200 -
+ok
+test_invalid_input (test_sentinel.HTTPTests.test_invalid_input) ... 127.0.0.1 - - [07/Dec/2026 15:43:23] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_rejection (test_sentinel.HTTPTests.test_rejection) ... 127.0.0.1 - - [07/Dec/2026 15:43:24] "POST /api/analyze HTTP/1.1" 200 -
+127.0.0.1 - - [07/Dec/2026 15:43:24] "POST /api/review HTTP/1.1" 200 -
+ok
+test_token_required (test_sentinel.HTTPTests.test_token_required) ... 127.0.0.1 - - [07/Dec/2026 15:43:24] "POST /api/analyze HTTP/1.1" 403 -
+ok
+test_claude_mock_tool_loop_and_scope (test_sentinel.MCPTests.test_claude_mock_tool_loop_and_scope) ... ok
+test_roundtrip (test_sentinel.MCPTests.test_roundtrip) ... ok
+test_unknown_tool (test_sentinel.MCPTests.test_unknown_tool) ... ok
+test_workflow (test_sentinel.MCPTests.test_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 6.217s
+
+OK

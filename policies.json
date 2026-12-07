@@ -1,0 +1,32 @@
+[
+  {
+    "id": "POL-01",
+    "title": "Reliability escalation",
+    "text": "If on-time performance falls below 90 percent or drops by at least 3 percentage points, open a reliability review. Assign an operations owner and verify incident records before attributing causation."
+  },
+  {
+    "id": "POL-02",
+    "title": "Equipment investigation",
+    "text": "For equipment failures and maintenance delays, review asset maintenance history, recurring fault codes and repair backlog. Verify whether affected assets overlap with delayed services."
+  },
+  {
+    "id": "POL-03",
+    "title": "Staffing and dispatch",
+    "text": "For staffing shortages or dispatch delays, compare roster coverage and dispatch records against service schedules. Escalate persistent gaps to the duty manager."
+  },
+  {
+    "id": "POL-04",
+    "title": "External disruption review",
+    "text": "For weather or external incidents, cross-check external disruption logs and timing. Separate controllable and uncontrollable factors before recommending changes."
+  },
+  {
+    "id": "POL-05",
+    "title": "Human approval and audit",
+    "text": "All recommendations are drafts until an authorized reviewer approves them. Do not execute operational changes automatically. Record evidence identifiers, reviewer decision and uncertainty."
+  },
+  {
+    "id": "POL-06",
+    "title": "Data quality and privacy",
+    "text": "Use aggregate operational metrics. Validate missing or duplicate records and denominator definitions. Never include sensitive employee or customer identifiers in an external model request."
+  }
+]
