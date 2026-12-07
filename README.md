@@ -23,7 +23,7 @@ An operations leader sees a decline in on-time performance. Conventional dashboa
 python app.py
 ```
 
-Open **http://127.0.0.1:8765** in your browser. Choose a region and run an investigation. Review the output and approve or reject it; approved briefs can be exported to JSON. Use `Ctrl+C` to stop the server. On Windows, use `py app.py` if `python` is unavailable. If the port is occupied, set `PORT` to another available port. No mandatory package installation or database setup.
+Open **https://zany-halibut-r4wrxq9q6rjqfp9w7-8765.app.github.dev/** in your browser. Choose a region and run an investigation. Review the output and approve or reject it; approved briefs can be exported to JSON. Use `Ctrl+C` to stop the server. On Windows, use `py app.py` if `python` is unavailable. If the port is occupied, set `PORT` to another available port. No mandatory package installation or database setup.
 
 ## Architecture
 
